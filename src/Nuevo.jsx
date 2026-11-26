@@ -16,7 +16,7 @@ function Nuevo()
 
     return(
         <div>
-            <h1>Contador de Rebea Rojas</h1>
+            <h1>Contador de Rebeca Rojas</h1>
             <h2>{contador}</h2>
             <button onClick={sumar}>
                 Click para aumentar el contador
